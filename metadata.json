@@ -1,0 +1,6 @@
+{
+  "name": "Bephone Landing Page",
+  "description": "A minimalist, premium single-page product landing page for the Bephone, inspired by Apple's design aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
