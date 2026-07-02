@@ -12,9 +12,9 @@ export interface PhoneColor {
   rimColor: string;
 }
 
-const bephoneHeroImg = '/src/assets/images/bephone_models_1783009578180.png';
-const frameImg = '/src/assets/images/frame.png';
-const bephoneLogoImg = '/src/assets/images/bephonelogo.png';
+const bephoneHeroImg = 'https://github.com/Hellomyfriend19/Bephone/blob/main/src/assets/images/bephone_models_1783009578180.png?raw=true';
+const frameImg = 'https://github.com/Hellomyfriend19/Bephone/blob/main/src/assets/images/frame.png?raw=true';
+const bephoneLogoImg = 'https://github.com/Hellomyfriend19/Bephone/blob/main/src/assets/images/bephonelogo.png?raw=true';
 
 // Declare global GSAP objects to prevent TS compiler errors
 const { gsap, ScrollTrigger, ScrollToPlugin, ScrollSmoother } = window as any;
